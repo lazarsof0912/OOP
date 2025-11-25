@@ -1,4 +1,17 @@
 package page;
 
+// Создаем класс (чертеж)
 public class Cat {
+    // Состояние (поля класса)
+    public String name;
+    public int age;
+    public String color;
+    // Поведение (методы класса)
+    public void meow() {
+        System.out.println("Мяу! Меня зовут " + name);
+    }
+    public void eat() {
+        System.out.println(name + " кушает.");
+    }
+
 }
