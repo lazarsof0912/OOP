@@ -1,4 +1,5 @@
 import page.Cat;
+import page.NewCat;
 
 public class CatWorld {
     public static void main(String[] args) {
@@ -11,5 +12,13 @@ public class CatWorld {
         // Вызываем поведение объекта barsik
         barsik.meow(); // Выведет: Мяу! Меня зовут Барсик
         barsik.eat();  // Выведет: Барсик кушает.
+
+        NewCat murzik = new NewCat("Murzik", 3, "white");
+        murzik.meow();
+        murzik.setAge(5);
+        System.out.println("Age of our cat is: " + murzik.getAge());
+        murzik.setColor("black");
+
+        murzik.meow();
     }
 }
