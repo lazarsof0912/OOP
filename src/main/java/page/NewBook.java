@@ -17,4 +17,5 @@ public class NewBook {
         System.out.println("Hello! This is new book  " + this.title + " I am "
                 + this.author  + this.pages);
     }
+
 }
